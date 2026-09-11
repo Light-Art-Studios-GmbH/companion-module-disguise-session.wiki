@@ -1,0 +1,15 @@
+**Designer Show Control**
+
+- [Home](Home)
+- [Setup](Setup)
+- [Transports](Transports)
+- [Sections and cues](Sections-and-Cues)
+- [Timecode](Timecode)
+- [Master output](Master-Output)
+- [Machines and failover](Machines-and-Failover)
+- [Editor](Editor)
+- [Layers](Layers)
+- [Notes](Notes)
+- [Variables and feedbacks](Variables-and-Feedbacks)
+- [Presets](Presets)
+- [Architecture](Architecture)
