@@ -3,7 +3,7 @@
 ## Variables per transport
 
 Every transport, every multitransport and the active transport provide the same set, prefixed with a key derived
-from the name: `$(d3-show-control:default_time_tc)`, `$(d3-show-control:active_section_label)`.
+from the name: `$(d3-session:default_time_tc)`, `$(d3-session:active_section_label)`.
 
 | Variable | Meaning |
 | --- | --- |

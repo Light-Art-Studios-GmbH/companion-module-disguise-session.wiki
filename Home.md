@@ -1,4 +1,4 @@
-# Designer Show Control
+# Designer Show Control (Disguise: Session API)
 
 **Designer Show Control** is a Bitfocus Companion connection module for **disguise Designer**. It talks to the
 session API of the Director – REST for commands and structure, the Live Update websocket for the running
@@ -23,7 +23,7 @@ and can show and control it on Stream Decks, in triggers and on any Companion su
 
 ## Quick start
 
-1. Install the module and add the connection **Disguise: Designer Show Control**.
+1. Install the module and add the connection **Disguise: Session API**.
 2. Enter the IP or hostname of the **Director**. A backup Director and an editor are optional.
 3. Save. The connection status shows the machine it talks to and the Designer version.
 4. Open the presets: drag the **Active transport** tiles onto a page and press play.
