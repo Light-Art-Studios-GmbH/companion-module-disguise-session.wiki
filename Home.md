@@ -20,6 +20,7 @@ and can show and control it on Stream Decks, in triggers and on any Companion su
 | Variables and feedbacks | The complete list | [Variables and feedbacks](Variables-and-Feedbacks) |
 | Presets | Ready-made Companion 5 tiles for all of the above | [Presets](Presets) |
 | How it works | REST, Live Update, one-shot Python, limits | [Architecture](Architecture) |
+| Troubleshooting | Installation while not in the official list, connection problems, MTU | [Troubleshooting](Troubleshooting) |
 
 ## Quick start
 

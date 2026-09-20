@@ -13,3 +13,4 @@
 - [Variables and feedbacks](Variables-and-Feedbacks)
 - [Presets](Presets)
 - [Architecture](Architecture)
+- [Troubleshooting](Troubleshooting)
