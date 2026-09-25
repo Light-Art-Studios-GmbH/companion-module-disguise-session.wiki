@@ -12,7 +12,7 @@ and can show and control it on Stream Decks, in triggers and on any Companion su
 | Transports | Play, stop, sections, tracks, engage, volume, brightness – per transport, per multitransport or for the active transport | [Transports](Transports) |
 | Sections and cues | A real "one section back", go to cue / note / tag / section by text, next-section countdowns, warnings | [Sections and cues](Sections-and-Cues) |
 | Timecode | Frame-accurate variables, timecode input display with matching indicator, go to timecode | [Timecode](Timecode) |
-| Master output | Fade up / fade down / hold with the project's fade duration | [Master output](Master-Output) |
+| Master output and project | Fade up / fade down / hold with the project's fade duration, save and backup (Alt+W) | [Master output and project](Master-Output) |
 | Machines and failover | Health per machine with acknowledgeable alerts, Director + backup host with automatic follow, failover replace / restore that also works when the Director is gone | [Machines and failover](Machines-and-Failover) |
 | Editor | Send commands to an editor, lock it to the Director or let it run independently | [Editor](Editor) |
 | Layers | New layers of any module type, clipboard of the GUI selection, fit to content, opacity keyframes, blend mode, mapping, play mode, section split / merge / crossfade, tags, insert / remove time | [Layers](Layers) |

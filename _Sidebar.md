@@ -5,7 +5,7 @@
 - [Transports](Transports)
 - [Sections and cues](Sections-and-Cues)
 - [Timecode](Timecode)
-- [Master output](Master-Output)
+- [Master output and project](Master-Output)
 - [Machines and failover](Machines-and-Failover)
 - [Editor](Editor)
 - [Layers](Layers)

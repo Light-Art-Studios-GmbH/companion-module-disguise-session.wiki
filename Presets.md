@@ -7,7 +7,7 @@ alert. Rotary tiles work on Stream Deck+ knobs.
 ## Session, Director and master
 
 Director status (green while connected), project and Designer version, where commands go, Director host and
-backup host (role as text, press = switch), master fade up / fade down toggle, master hold.
+backup host (role as text, press = switch), master fade up / fade down toggle, master hold, save project.
 
 ## Editor
 
