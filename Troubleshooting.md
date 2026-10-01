@@ -41,6 +41,15 @@ networks that reduce the usable packet size, and mixed MTU settings between the 
 Director. Either enable the larger MTU (jumbo frames) everywhere along the path, or lower the MTU of the Companion
 machine's interface to the largest size that passes the ping test (payload + 28 bytes).
 
+## After a Designer restart
+
+The module reconnects on its own as soon as Designer answers again (usually within a second of the project being
+loaded) and re-reads the session. Until the playhead arrives, section jumps use Designer's own next / previous
+section, and the edit tools that write at the playhead (new layer, paste, fade here, tags, notes, split / merge,
+crossfade, insert time) report "no live playhead … try again" instead of writing at a wrong position. Note that
+Designer usually starts the transports at the beginning of the track after a restart. Fixed in 1.2.1 – earlier
+versions could stay disconnected after a restart and jump from an old position.
+
 ## Variables do not move
 
 The Live Update websocket is blocked or the address belongs to an Actor. The Companion log shows "Live Update
